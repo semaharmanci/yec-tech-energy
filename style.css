@@ -40,9 +40,9 @@ header {
 }
 
 .logo img {
-    height: 80px;
+    height: 55px;
     width: auto;
-    object-fit: contain;
+    
 }
 nav {
     display: flex;
@@ -1308,17 +1308,3 @@ nav a.active::after{
         max-width: 220px;
     }
 } 
-
-header .logo img {
-    height: 85px !important;
-    width: auto !important;
-    max-height: none !important;
-    object-fit: contain;
-}
-
-/* MOBİL LOGO */
-@media (max-width: 900px) {
-    header .logo img {
-        height: 60px !important;
-    }
-}
