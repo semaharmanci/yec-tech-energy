@@ -1259,3 +1259,53 @@ nav a.active::after{
         flex: 1;
     }
 }
+
+/* ABOUT TEAM MEMBERS */
+
+.about-image {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.about-person {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+}
+
+.about-person img {
+    width: 100%;
+    max-width: 260px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 12px;
+    filter: brightness(75%);
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.about-person h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.about-person p {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .about-image {
+        width: 100%;
+        gap: 15px;
+    }
+
+    .about-person img {
+        max-width: 220px;
+    }
+}
