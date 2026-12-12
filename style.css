@@ -1309,50 +1309,5 @@ nav a.active::after{
         max-width: 220px;
     }
 } 
-/* IMAGE LIGHTBOX */
 
-.about-person img {
-    cursor: zoom-in;
-}
-
-.image-lightbox {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,0.92);
-    z-index: 999999;
-
-    justify-content: center;
-    align-items: center;
-    padding: 30px;
-}
-
-.image-lightbox.active {
-    display: flex;
-}
-
-.image-lightbox img {
-    max-width: 90%;
-    max-height: 85vh;
-    width: auto;
-    height: auto;
-    object-fit: contain;
-    border-radius: 10px;
-}
-
-.lightbox-close {
-    position: absolute;
-    top: 20px;
-    right: 35px;
-    color: white;
-    font-size: 45px;
-    cursor: pointer;
-}
-
-@media (max-width: 768px) {
-    .image-lightbox img {
-        max-width: 95%;
-        max-height: 75vh;
-    }
-}
 
