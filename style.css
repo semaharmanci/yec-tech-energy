@@ -1309,4 +1309,16 @@ nav a.active::after{
     }
 } 
 
+header .logo img {
+    height: 85px !important;
+    width: auto !important;
+    max-height: none !important;
+    object-fit: contain;
+}
 
+/* MOBİL LOGO */
+@media (max-width: 900px) {
+    header .logo img {
+        height: 60px !important;
+    }
+}
